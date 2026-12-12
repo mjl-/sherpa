@@ -32,7 +32,7 @@ import (
 
 	"github.com/mjl-/sherpa"
 	"github.com/mjl-/sherpa/client"
-	"github.com/mjl-/sherpadoc"
+	"xmjl.nl/sherpadoc"
 )
 
 var (

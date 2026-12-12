@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mjl-/sherpadoc"
+	"xmjl.nl/sherpadoc"
 )
 
 var testI int64
