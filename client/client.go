@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/mjl-/sherpa"
+	"xmjl.nl/sherpa"
 )
 
 const (

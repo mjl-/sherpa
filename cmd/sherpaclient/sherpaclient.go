@@ -30,8 +30,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/mjl-/sherpa"
-	"github.com/mjl-/sherpa/client"
+	"xmjl.nl/sherpa"
+	"xmjl.nl/sherpa/client"
 	"xmjl.nl/sherpadoc"
 )
 

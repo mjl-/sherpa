@@ -1,4 +1,4 @@
-module github.com/mjl-/sherpa
+module xmjl.nl/sherpa
 
 go 1.21
 
